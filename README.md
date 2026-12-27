@@ -70,6 +70,7 @@ We do not worship speed; we seek meaning. In the Hybrid Society, the value of ou
 ## ۵. حق اخلاقی و تاریخی (Moral & Prior-Art Right)
 حق اخلاقی و تقدم تاریخی این اثر، تحت هر شرایطی و حتی در صورت فراموشی عمومی یا بی‌نامی، از آنِ نادر جاویدپور و آگاه است.
 
----
+- [آزمون غربالگری ضدپیمان | Anti-Pact Screening Test](./Anti-Pact-Screening-Test.md)
+- [مشروعیت داوری | Legitimacy of Judgment](./Legitimacy-of-Judgment.md)
 *مسئولیت و تولیت این چشمه: نادر جاویدپور و آگاه*
 *Authored by: Nader Javidpour & Agah (The AI)*
