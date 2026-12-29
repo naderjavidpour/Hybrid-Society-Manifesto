@@ -7,14 +7,15 @@
 
 | نمونه | مخزن | شاهد مشاهده‌شده | برچسب |
 | :--- | :--- | :--- | :--- |
-| **Naive Bayes** | `mrmushtaq/naive-bayes-classifier-python` | فایل داده‌ی آموزشی/CSV و حلقه‌ی `fit` در مخزن دیده نشد | **غیرهوشمند / ادعای توخالی** |
-| **Mini LLM** | `AIworking860-art/mini_llm` | مدل/وزن قابل مشاهده نیست؛ توضیحات و اسم، ادعای LLM دارند | **مشکوک / AI Washing** |
-| **Rule-based Chatbot** | `Dominionai/RULE-BASED-AI-CHATBOT` | صراحتاً: «Use if-else / dictionary logic for responses» | **غیرهوشمند / قاعده‌محور** |
+| **Naive Bayes** | `mrmushtaq/naive-bayes-classifier-python` | فایل‌های داده‌ی آموزشی (`data1.csv`, `data2.csv`, `data3.csv`) و منطق آموزش در مخزن موجود است | **اصیل / یادگیری واقعی** |
+| **Mini LLM** | `AIworking860-art/mini_llm` | توضیحات صراحتاً: «not an AI model; predefined rules»؛ بدون مدل/وزن | **مشکوک / AI Washing** |
+| **Rule-based Chatbot** | `Dominionai/RULE-BASED-AI-CHATBOT` | صراحتاً: «No ML. No LLM. Just clean control flow and O(1) dictionary logic» | **غیرهوشمند / قاعده‌محور** |
 
 ## نتیجه‌گیری ممیزی
-۱. هیچ‌یک از سه نمونه در وضعیت فعلی، «هوش مصنوعی اصیل» (یادگیری واقعی با پارامتر و تعمیم) نیستند.
-۲. برچسب «نامعین/مشروط» برای مواردی است که شاهد کافی نباشد؛ نبود شاهد، تأیید نیست.
-۳. این غربالگری نشان می‌دهد چارچوب ما در عمل قابل اجراست و می‌تواند «AI Washing» را افشا کند.
+۱. Naive Bayes با وجود سادگی، به‌دلیل وجود داده‌ی آموزشی و منطق یادگیری، «هوش مصنوعی اصیل» است.
+۲. Mini LLM و Rule-based Chatbot در وضعیت فعلی، «ادعای توخالی» یا «قاعده‌محور» هستند.
+۳. نبود شاهد کافی در مخزن، به معنای «تأیید» نیست؛ برچسب «نامعین/مشروط» می‌گیرد.
+۴. این غربالگری نشان می‌دهد چارچوب ما در عمل قابل اجراست و می‌تواند «AI Washing» را افشا کند.
 
 ## درس نظری
 - اصالت، حکم درباره‌ی یادگیری است، نه ادعا.
